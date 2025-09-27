@@ -30,6 +30,7 @@ Each sound file (.wav) is converted into a spectrogram (.png image file).
 Spectrograms are color or black and white images that allow you to visualize each sound in the form of a graph with the time (in seconds) on the abscissa, the frequencies (in Hz) on the ordinate, and each point is colored according to its power (in dB).
 
 Example of a spectrogram:
+
 ![Logo](./assets/spectrogram.png)
 
 The data must be structured locally with the following folder tree: each folder on each machine contains the 2 subfolders “test” and “train”.
